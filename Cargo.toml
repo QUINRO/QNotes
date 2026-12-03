@@ -1,0 +1,39 @@
+[package]
+name = "qnotes-native"
+version = "0.5.5"
+edition = "2024"
+
+[dependencies]
+tiny-skia = { version = "=0.11.4", default-features = false, features = ["std", "simd"] }
+arboard = "=3.7.0"
+eframe = { version = "=0.33.3", default-features = false, features = ["default_fonts", "glow"] }
+rfd = "=0.15.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+tempfile = "3"
+uuid = { version = "1", features = ["v4"] }
+base64 = "0.22"
+zip = { version = "=8.6.0", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp"] }
+kurbo = "0.13"
+fnv = "1"
+earcutr = "0.4"
+palette = { version = "0.7", default-features = false, features = ["std"] }
+
+[target.'cfg(windows)'.dependencies]
+winit = "=0.30.13"
+windows-sys = { version = "=0.61.2", features = ["Win32_Graphics_Gdi", "Win32_UI_Controls", "Win32_System_LibraryLoader", "Win32_System_Diagnostics_Debug", "Win32_UI_Input_Pointer", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging", "Win32_System_DataExchange"] }
+windows = { version = "=0.62.2", features = ["Data_Pdf", "Storage", "UI_Input_Inking", "Storage_Streams", "Win32_System_WinRT", "Win32_UI_Controls_RichEdit", "Win32_Graphics_Gdi"] }
+
+windows-future = "=0.3.2"
+
+
+windows-collections = "=0.3.2"
+
+
+
+
+
+[workspace]
+members = [".", "crates/qn-core", "crates/qn-spikes", "crates/qn-store"]
+resolver = "3"

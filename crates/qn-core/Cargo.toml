@@ -1,0 +1,13 @@
+[package]
+name = "qn-core"
+version = "0.1.0"
+edition = "2024"
+description = "QNotes 2.0 pure document logic: no UI, no OS dependencies"
+
+[dependencies]
+emath = "=0.33.3"
+kurbo = "0.13"
+earcutr = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+uuid = { version = "1", features = ["v4"] }

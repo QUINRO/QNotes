@@ -1,0 +1,198 @@
+{
+  "signals": [
+    [
+      [
+        "span",
+        "ENG 2031 · Signals & Systems"
+      ],
+      [
+        "span",
+        "Autumn Semester · Prof. A. Haddad"
+      ],
+      [
+        "h1",
+        "Lecture 7 — Fourier Series Representation"
+      ],
+      [
+        "p",
+        "Representing continuous-time periodic signals as linear combinations of orthogonal sinusoids."
+      ],
+      [
+        "h2",
+        "1. Learning Objectives"
+      ],
+      [
+        "li",
+        "Express arbitrary periodic continuous-time signals as a Fourier series."
+      ],
+      [
+        "li",
+        "Compute harmonic coefficients an and bn using orthogonality."
+      ],
+      [
+        "li",
+        "Understand the Gibbs phenomenon and harmonic magnitude decay."
+      ],
+      [
+        "span",
+        "Definition"
+      ],
+      [
+        "p",
+        "A signal x(t) with fundamental period T and frequency ω₀ = 2π/T is represented by:"
+      ],
+      [
+        "equation",
+        "x(t) = a₀ + ∑ₙ₌₁^∞ [ aₙ cos(nω₀t) + bₙ sin(nω₀t) ]"
+      ],
+      [
+        "h2",
+        "2. Orthogonality Integrals"
+      ],
+      [
+        "p",
+        "Coefficients are evaluated over any interval of length T:"
+      ],
+      [
+        "equation",
+        "a₀ = (1/T) ∫_T x(t) dt"
+      ],
+      [
+        "equation",
+        "aₙ = (2/T) ∫_T x(t) cos(nω₀t) dt ,   bₙ = (2/T) ∫_T x(t) sin(nω₀t) dt"
+      ]
+    ],
+    [
+      [
+        "span",
+        "ENG 2031 · Signals & Systems"
+      ],
+      [
+        "span",
+        "Lecture 7 (cont.)"
+      ],
+      [
+        "h2",
+        "3. Worked Example: Square Wave"
+      ],
+      [
+        "p",
+        "For an odd square wave of amplitude 1 and period 2π, all even coefficients vanish:"
+      ],
+      [
+        "equation",
+        "x(t) = (4/π) ∑_{k odd} (1/k) sin(kt)"
+      ],
+      [
+        "p",
+        "Near discontinuities, partial sums overshoot by approximately 9% (the Gibbs Phenomenon)."
+      ]
+    ],
+    [
+      [
+        "span",
+        "ENG 2031 · Signals & Systems"
+      ],
+      [
+        "span",
+        "Convolution & LTI Response"
+      ],
+      [
+        "h2",
+        "4. Convolution Representation"
+      ],
+      [
+        "p",
+        "The response y(t) of any linear time-invariant system to input x(t) is governed by:"
+      ],
+      [
+        "equation",
+        "y(t) = (x ∗ h)(t) = ∫_{-∞}^∞ x(τ) h(t - τ) dτ"
+      ]
+    ],
+    [
+      [
+        "span",
+        "ENG 2031 · Signals & Systems"
+      ],
+      [
+        "span",
+        "RC Filter Analysis"
+      ],
+      [
+        "h2",
+        "5. First-Order RC Low-Pass Filter"
+      ],
+      [
+        "p",
+        "Differential equation: RC · (dy/dt) + y(t) = x(t)"
+      ],
+      [
+        "equation",
+        "H(ω) = 1 / (1 + jωRC),   ω_c = 1 / (RC)"
+      ]
+    ]
+  ],
+  "linalg": [
+    [
+      [
+        "span",
+        "MATH 2210 · Linear Algebra"
+      ],
+      [
+        "span",
+        "Problem Set 5"
+      ],
+      [
+        "h1",
+        "Eigenvalues & Diagonalisation"
+      ],
+      [
+        "p",
+        "Due Friday · Show all intermediate matrices and algebraic steps."
+      ],
+      [
+        "span",
+        "Definition"
+      ],
+      [
+        "p",
+        "A scalar λ is an eigenvalue of n×n matrix A if there exists a non-zero vector v such that A v = λ v."
+      ],
+      [
+        "h2",
+        "Worked Example"
+      ],
+      [
+        "p",
+        "Characteristic polynomial: det(A − λ I) = 0"
+      ]
+    ],
+    [
+      [
+        "span",
+        "MATH 2210 · Linear Algebra"
+      ],
+      [
+        "span",
+        "Problem Set 5 (cont.)"
+      ],
+      [
+        "h2",
+        "Practice Problems"
+      ],
+      [
+        "li",
+        "Find the eigenvalues and eigenvectors of matrix [ [4, 1], [2, 3] ]."
+      ],
+      [
+        "li",
+        "Prove that real symmetric matrices have orthogonal eigenspaces."
+      ],
+      [
+        "li",
+        "Compute A¹⁰ for A = [ [2, 1], [1, 2] ] using diagonalization A = P D P⁻¹."
+      ]
+    ]
+  ]
+}
